@@ -20,7 +20,7 @@
 body{line-height:2.1;letter-spacing:.04em}
 </style>
 </head>
-<body data-deadline-key="chitose_bansou_v1" data-deadline-hours="72">
+<body data-deadline-key="chitose_bansou_v2" data-deadline-days="3">
 
 <div class="prog" aria-hidden="true"><i id="progbar"></i></div>
 
@@ -43,6 +43,7 @@ body{line-height:2.1;letter-spacing:.04em}
     <span class="lt">3日間の優先案内</span>
     <div class="lh">鑑定の言葉が残ってる<br><span class="g">今のうちに</span></div>
     <div class="ld">2週間 15,800円 ／ 1ヶ月 39,800円<br>3ヶ月 99,800円 ／ 6ヶ月 159,800円</div>
+    <div class="ln2">このページを初めて開いた日を基準に、3日後の24時まで。再読み込みしても残り時間は戻りません。</div>
     <div class="cd" aria-label="残り時間">
       <div class="u"><b data-d>-</b><i>日</i></div><div class="sep">:</div>
       <div class="u"><b data-h>--</b><i>時間</i></div><div class="sep">:</div>
@@ -51,6 +52,12 @@ body{line-height:2.1;letter-spacing:.04em}
     </div>
     <div class="cd-expired">3日間の優先案内期間は終了しました。<br>お申し込みは受け付けています。</div>
     <div class="ln2">3日間は、ゆっくり考えるための目安です</div>
+    <!-- 要確認: 枠の表示は実際の月の受付人数と合わせる -->
+    <div class="stock">
+      <div class="sl"><span>今月受けられる伴走枠</span><b>残りわずか</b></div>
+      <div class="bar"><i style="--fill:91%"></i></div>
+      <div class="sn">お返事を大切にするため、人数を絞っています</div>
+    </div>
   </div>
 </div>
 
@@ -330,13 +337,13 @@ body{line-height:2.1;letter-spacing:.04em}
 </footer>
 
 <div class="sticky" id="sticky">
-  <span class="lab">サポートのお申し込み受付中</span>
+  <span class="lab"><span class="hot">残りわずか</span>サポート受付中<span class="cdmini"></span></span>
   <div class="row">
     <div class="pricebox"><div class="p">15,800<small>円〜</small></div><div class="n">4つのプラン</div></div>
     <a href="#plan">プランを選ぶ</a>
   </div>
 </div>
 
-<script src="../assets/lp.js?v=202612111"></script>
+<script src="../assets/lp.js?v=202612112"></script>
 </body>
 </html>
