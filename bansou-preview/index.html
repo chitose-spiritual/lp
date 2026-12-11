@@ -18,6 +18,19 @@
   --kon:#46263F; --rose:#9A4E7E; --wis:#7A588C;
 }
 body{line-height:2.1;letter-spacing:.04em}
+.plan .wave .rings i{width:13px;height:13px}
+.plan .wave .rings i.f{animation:orbglow 2.4s ease-in-out infinite}
+.plan .wave .rings i.f:nth-child(2){animation-delay:0.18s}
+.plan .wave .rings i.f:nth-child(3){animation-delay:0.36s}
+.plan .wave .rings i.f:nth-child(4){animation-delay:0.54s}
+.plan .wave .rings i.f:nth-child(5){animation-delay:0.72s}
+.plan .wave .rings i.f:nth-child(6){animation-delay:0.90s}
+.plan .wave .rings i.f:nth-child(7){animation-delay:1.08s}
+.plan .wave .rings i.f:nth-child(8){animation-delay:1.26s}
+.plan .wave .rings i.f:nth-child(9){animation-delay:1.44s}
+.plan .wave .rings i.f:nth-child(10){animation-delay:1.62s}
+@keyframes orbglow{0%,100%{box-shadow:0 0 7px rgba(245,223,160,.45);transform:scale(1)}50%{box-shadow:0 0 18px 4px rgba(245,223,160,.9);transform:scale(1.18)}}
+@media (prefers-reduced-motion:reduce){.plan .wave .rings i.f{animation:none}}
 </style>
 </head>
 <body data-deadline-key="chitose_bansou_v2" data-deadline-days="3">
@@ -187,7 +200,7 @@ body{line-height:2.1;letter-spacing:.04em}
     <a class="cta rv" href="#plan">
       <span class="arrow">▼</span>
       <span class="btn">一緒に歩く</span>
-      <span class="sub">▶ プランと料金を見る</span>
+      <span class="sub">▶ 送る波動の力が、プランごとに違います</span>
     </a>
   </div>
 </section>
@@ -218,7 +231,12 @@ body{line-height:2.1;letter-spacing:.04em}
     <div class="gline"></div>
     <div class="stag">
       <p class="tc">お届けする内容は、<br>どのプランも同じです。</p>
-      <p class="tc">毎朝のメッセージ、LINEチャット、<br>現実ナビゲート、遠隔ほどき。<br><span class="ew">違うのは、一緒におる長さ</span>です。</p>
+      <p class="tc">プランの違いは、<br>あなたに送る<span class="ew">波動の力と深さ</span>です。</p>
+      <p class="tc">毎朝のメッセージ、LINEチャット、<br>現実ナビゲート、遠隔ほどき。<br><span class="ew">違うのは、一緒におる長さと、<br>波動が重なる回数</span>です。</p>
+    </div>
+    <div class="quote stag">
+      <p>2週間は、表面まで。<br>1ヶ月で、身体まで。<br>3ヶ月で、奥まで。<br>6ヶ月で、根っこまで。</p>
+      <p>送る<span class="ew">波動の力</span>が、<br>重なっていきます。</p>
     </div>
     <div class="moonwrap" aria-hidden="true">
       <div class="col"><div class="m m1"><i></i></div><div class="lb">2週</div></div>
@@ -233,6 +251,12 @@ body{line-height:2.1;letter-spacing:.04em}
       <div class="pterm">お試し2週間</div>
       <div class="price"><span class="num-gold">15,800</span><small>円</small></div>
       <div class="goal">繰り返しの糸口に、<br>気づくところまで</div>
+      <div class="wave" aria-hidden="true">
+        <div class="lbl">送る波動の力（重なる回数）</div>
+        <div class="rings"><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cnt">およそ<b class="num-gold">2〜4</b>回</div>
+      </div>
+      <p class="honest tc" style="font-size:14px">表面まで届く力。<br>いちばん揺れてるところを、ゆるめます</p>
       <p>「続けられるか分からへん」という方は、まず2週間だけ一緒に歩いてみませんか。</p>
       <a class="pbtn" data-buy="s1" href="https://pmsdqb4c2p0emj0yagvc.stores.jp/items/6b1bf5c57fc946377a873927">糸口サポートに申し込む</a>
     </div>
@@ -243,6 +267,12 @@ body{line-height:2.1;letter-spacing:.04em}
       <div class="pterm">1ヶ月プラン</div>
       <div class="price"><span class="num-gold">39,800</span><small>円</small></div>
       <div class="goal">いつもと違うほうを、<br>選んでみるところまで</div>
+      <div class="wave" aria-hidden="true">
+        <div class="lbl">送る波動の力（重なる回数）</div>
+        <div class="rings"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cnt">およそ<b class="num-gold">4〜8</b>回</div>
+      </div>
+      <p class="honest tc" style="font-size:14px">身体まで届く力。<br>違う選び方を、少しずつ覚えていきます</p>
       <p>気づいたことを、毎日の中で試していく1ヶ月です。</p>
       <a class="pbtn" data-buy="s2" href="https://pmsdqb4c2p0emj0yagvc.stores.jp/items/6b1bf74c80e98b4d53eed09f">糸ほどきサポートに申し込む</a>
     </div>
@@ -254,6 +284,12 @@ body{line-height:2.1;letter-spacing:.04em}
       <div class="pterm">3ヶ月プラン</div>
       <div class="price"><span class="num-gold">99,800</span><small>円</small></div>
       <div class="goal">新しい選び方が、<br>当たり前になるところまで</div>
+      <div class="wave" aria-hidden="true">
+        <div class="lbl">送る波動の力（重なる回数）</div>
+        <div class="rings"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i></div>
+        <div class="cnt">およそ<b class="num-gold">12〜24</b>回</div>
+      </div>
+      <p class="honest tc" style="font-size:14px">奥まで届く力。<br>戻りそうな波を、越えていきます</p>
       <p>一回変われても、戻りそうになる日は来ます。<strong>その波を一緒に越える3ヶ月です。</strong></p>
       <a class="pbtn" data-buy="s3" href="https://pmsdqb4c2p0emj0yagvc.stores.jp/items/6b1bf99633ac87db4bb8fde3">結び直しサポートに申し込む</a>
     </div>
@@ -264,6 +300,12 @@ body{line-height:2.1;letter-spacing:.04em}
       <div class="pterm">6ヶ月プラン</div>
       <div class="price"><span class="num-gold">159,800</span><small>円</small></div>
       <div class="goal">自分の手で、<br>これからを紡ぐところまで</div>
+      <div class="wave" aria-hidden="true">
+        <div class="lbl">送る波動の力（重なる回数）</div>
+        <div class="rings"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></div>
+        <div class="cnt">およそ<b class="num-gold">24〜48</b>回</div>
+      </div>
+      <p class="honest tc" style="font-size:14px">根っこまで届く力。<br>魂の結び目を、じっくりほどきます</p>
       <p>恋愛も、仕事も、お金も、家族も。季節が変わるあいだ、じっくりほどいていきます。</p>
       <a class="pbtn" data-buy="s4" href="https://pmsdqb4c2p0emj0yagvc.stores.jp/items/6b1bfb58198ced965bdef7aa">魂紡ぎサポートに申し込む</a>
     </div>
